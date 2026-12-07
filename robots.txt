@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin
+Disallow: /it-delivery-check/result
+Disallow: /nl/it-delivery-check/result
+Sitemap: https://basvandriel.nl/sitemap.xml
