@@ -48,8 +48,8 @@ files.
 ## Looking for the old portfolio?
 
 ```sh
-git clone https://github.com/basvandriel/portfolio-website.git
-cd portfolio-website
+git clone https://github.com/basvandriel/basvandriel-nl.git
+cd basvandriel-nl
 git checkout portfolio-archive-2026
 ```
 
